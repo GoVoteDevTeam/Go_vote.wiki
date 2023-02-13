@@ -3,7 +3,8 @@
 ファイル取り込み～プルリクエストまで
 
 # Github Gitとは何か -What is Git and GitHub-
-*What is Git?* :　<https://tcd-theme.com/2019/12/what-is-git.html?gclid=CjwKCAjw2OiaBhBSEiwAh2ZSP3-Y5SFGOXhk6btMOWm2A64TKsL3Zkhc03IFZI35CziB9E27oCcaPhoC024QAvD_BwE>
+*What is Git?* :　<https://tcd-theme.com/2019/12/what-is-git.html?gclid=CjwKCAjw2OiaBhBSEiwAh2ZSP3-Y5SFGOXhk6btMOWm2A64TKsL3Zkhc03IFZI35CziB9E27oCcaPhoC024QAvD_BwE><br>
+
 *What is Github?* : <https://github.co.jp/>
 
 ## 新規ファイルを「C:\xampp\htdocs\新規ファイル」 というような構成で作成
@@ -18,10 +19,9 @@ $ git clone "git-hub-code-url"
 ```
 
 ## 初期ブランチである、【master】ブランチに遷移　※(master)が表示されないとき
-バージョン管理を行っているファイルは"HEW_IH12_5"に遷移します。*ctrl+@*から、新規ファイルの*git bash*に入ってください
-
+バージョン管理を行っているファイルに遷移します。
 ```
-$ cd HEW_IH12_5
+$ cd {clone repo}
 ```
 
 ## ※Git初期設定が行っていない場合 -If you have not completed the initial setup of Git-
