@@ -1,1 +1,1 @@
-Welcome to the Go_vote wiki!
+ここでは、チームにつたえたい技術関係の記事がまとまっています。
